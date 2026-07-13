@@ -1,0 +1,23 @@
+.display{
+    display: flex;
+}
+
+.listStyle{
+    list-style: none;
+}
+
+.justifyCenter{
+    justify-content: center;
+}
+
+.alignItem{
+    align-items: center;
+}
+
+.bgColor{
+    background-color: #1f1f1f;
+}
+
+.justifyEnd{
+    justify-content: end;
+}

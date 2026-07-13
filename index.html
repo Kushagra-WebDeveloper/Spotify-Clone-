@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="icon" sizes="32x32" type="image/png"
+        href="https://open.spotifycdn.com/cdn/images/favicon32.b64ecc03.png">
+    <link rel="stylesheet" href="utility.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header display justifyCenter">
+        <div class="navbar_left common display alignItem">
+            <ul class="display listStyle alignItem">
+                <li><img title="Spotify" class="pointer" src="svgs/logo.svg"></li>
+                <li class="home" title="Home">
+                    <div class="circle display justifyCenter"><img class="pointer" src="svgs/home.svg"></div>
+                </li>
+                <li class="searchPanel">
+                    <div class="searchBar display alignItem">
+                        <img title="Search" class="search pointer" src="svgs/search.svg" alt="">
+                        <input type="text" placeholder="What do you want to play?">
+                        <!-- <img title="Browse" class="browse pointer" src="svgs/browse.svg" alt=""> -->
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="navbar_right common display alignItem justifyEnd">
+            <ul id="mobileMenu" class="mobile-menu display listStyle alignItem justifyEnd">
+                <li id="close" class="close-btn" onclick="closetoggleSidebar()">
+                    ✕
+                </li>
+                <li class="premium pointer">
+                    <p>Explore Premium</p>
+                </li>
+
+                <li class="download display alignItem pointer">
+                    <img src="svgs/download.svg">
+                    <p>Install App</p>
+                </li>
+
+                <li class="bell pointer">
+                    <img src="svgs/bell.svg">
+                </li>
+
+                <li class="community pointer">
+                    <img src="svgs/community.svg">
+                </li>
+            </ul>
+            <button class="profile-btn" onclick="toggleSidebar()">
+                <div class="profile-icon"></div>
+            </button>
+        </div>
+    </div>
+
+    <div class="main display">
+
+        <div class="box1 display alignCenter extend">
+
+            <div class="hover display" onclick="main_left_open()">
+                <a id="close_lib" title="Open Your Library" href="#">
+                    <svg class="close_lib_svg" xmlns="http://www.w3.org/2000/svg" fill="rgb(148, 146, 146, 0.8)"
+                        data-encore-id="icon" role="img" aria-hidden="true" class="e-10451-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M14.5 2.134a1 1 0 0 1 1 0l6 3.464a1 1 0 0 1 .5.866V21a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V3a1 1 0 0 1 .5-.866M16 4.732V20h4V7.041zM3 22a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v18a1 1 0 0 1-1 1m6 0a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v18a1 1 0 0 1-1 1">
+                        </path>
+                    </svg>
+                </a>
+                <a id="open_lib" href="#">
+                    <svg class="open_lib_svg" xmlns="http://www.w3.org/2000/svg" fill="rgba(255, 255, 255, 0.501)"
+                        data-encore-id="icon" role="img" aria-hidden="true"
+                        class="e-10451-icon e-10451-icon--auto-mirror" viewBox="0 0 16 16"
+                        style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                        <path
+                            d="M10.97 5.47a.75.75 0 1 1 1.06 1.06L10.56 8l1.47 1.47a.75.75 0 1 1-1.06 1.06l-2-2a.75.75 0 0 1 0-1.06z">
+                        </path>
+                        <path
+                            d="M1 0a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V1a1 1 0 0 0-1-1zm.5 1.5H5v13H1.5zm13 13h-8v-13h8z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="main_left display justifyCenter alignCenter">
+                <div class="main_left_box1 main_left_common display alignItem">
+                    <div class="display justifyCenter alignCenter">
+                        <h3>Your Libraray</h3>
+                    </div>
+                    <div class="b  display justifyCenter alignCenter">Create</div>
+                    <div class="display justifyCenter alignCenter" onclick="main_left_close()">
+                        <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M6.99486 7.00636C6.60433 7.39689 6.60433 8.03005 6.99486 8.42058L10.58 12.0057L6.99486 15.5909C6.60433 15.9814 6.60433 16.6146 6.99486 17.0051C7.38538 17.3956 8.01855 17.3956 8.40907 17.0051L11.9942 13.4199L15.5794 17.0051C15.9699 17.3956 16.6031 17.3956 16.9936 17.0051C17.3841 16.6146 17.3841 15.9814 16.9936 15.5909L13.4084 12.0057L16.9936 8.42059C17.3841 8.03007 17.3841 7.3969 16.9936 7.00638C16.603 6.61585 15.9699 6.61585 15.5794 7.00638L11.9942 10.5915L8.40907 7.00636C8.01855 6.61584 7.38538 6.61584 6.99486 7.00636Z"
+                                fill="#ffffff" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="main_left_box2 main_left_common display">
+                    <ul class="display">
+                    </ul>
+                </div>
+            </div>
+
+            <a id="plus" class="display justifyCenter alignItem" title="Create Playlist,folder" href="#">
+                <svg class="plus" xmlns="http://www.w3.org/2000/svg" fill="white" data-encore-id="icon" role="img"
+                    aria-hidden="true" class="e-10451-icon GorxihKONk8nwCGm" viewBox="0 0 16 16"
+                    style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                    <path
+                        d="M15.25 8a.75.75 0 0 1-.75.75H8.75v5.75a.75.75 0 0 1-1.5 0V8.75H1.5a.75.75 0 0 1 0-1.5h5.75V1.5a.75.75 0 0 1 1.5 0v5.75h5.75a.75.75 0 0 1 .75.75">
+                    </path>
+                </svg>
+            </a>
+        </div>
+
+        <div class="box2 display">
+            <div class="card display" id="cardsContainer">
+
+                <!-- <div class="box2_box">
+                    <div class="box2_box_1">
+                        <img src="https://preview.redd.it/albums-where-every-song-couldve-been-a-single-v0-oibjrwsfkptf1.jpg?width=316&format=pjpg&auto=webp&s=4ecef97b29843729a7a2276cd0c656653d35d07d"
+                            alt="">
+                    </div>
+                    <div class="box2_box_2">
+                        <div class="text-wrapper">
+                            <span class="commonSpan">
+                                <marquee id="songTitle" behavior="alternate" direction="left" loop="2"
+                                    onfinish="stopScrolling()">
+                                    This text will scroll exactly one time and then stop here.
+                                </marquee>
+                            </span>
+                        </div>
+
+                        <div class="text-wrapper">
+                            <span class="commonSpan">
+                                <marquee id="song Artist" behavior="alternate" direction="left" loop="2"
+                                    onfinish="stopScrolling()">
+                                    This text will scroll exactly one time and then stop here.
+                                </marquee>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="box2_box"></div> -->
+            </div>
+        </div>
+
+        <!-- <div class="box3 display alignItem justifyCenter">
+            <a class=" display justifyCenter" href="#">
+                <svg class="side" xmlns="http://www.w3.org/2000/svg" fill="rgba(255, 255, 255, 0.615)"
+                    title="Show Now Playing View" data-encore-id="icon" role="img" aria-hidden="true"
+                    class="e-10451-icon e-10451-icon--auto-mirror" viewBox="0 0 16 16"
+                    style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                    <path
+                        d="M11.03.47a.75.75 0 0 1 0 1.06L4.56 8l6.47 6.47a.75.75 0 1 1-1.06 1.06L2.44 8 9.97.47a.75.75 0 0 1 1.06 0">
+                    </path>
+                </svg>
+            </a>
+        </div> -->
+    </div>
+
+    <div class="footer display justifyCenter">
+        <footer class="player display justifyCenter">
+
+            <!-- Left -->
+            <div class="song-info display">
+                <img src="" alt="">
+                <div class="song-details display">
+                    <h5>Tere Paas Main - Female Version</h5>
+                    <p>A.R. Rahman, Deepali Sahai</p>
+                </div>
+            </div>
+
+            <!-- Center -->
+            <div class="player-center">
+
+                <div class="controls">
+                    <!-- <span>🔀</span> -->
+                    <span>⏮</span>
+
+                    <button class="play-btn" onclick="playPause()">
+                        ⏸
+                    </button>
+
+                    <span>⏭</span>
+                    <!-- <span>🔁</span> -->
+                </div>
+
+                <div class="progress-area">
+                    <span id=currentTime>0:00</span>
+
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+
+                    <span id="duration">4:04</span>
+                </div>
+            </div>
+
+            <!-- Right -->
+            <div class="right-controls favourate">
+                <img src="svgs/black_heart.svg" alt="">
+            </div>
+
+        </footer>
+    </div>
+
+    <script src="script1.js">
+    </script>
+</body>
+
+</html>
+
+<!--     xmlns="http://www.w3.org/2000/svg" fill="white"    -->
+
+<!-- <div class="main_left">
+    <div class="left_boxes1">
+        <span>Your Library</span>
+        <span>+ Create</span>
+    </div>
+    <div class="left_boxes2">
+        <div class="left_boxex_b1">Create your first playlist</div>
+        <div class="left_boxex_b2">It's easy, we'll help you</div>
+        <div class="left_boxex_b3">Create playlist</div>
+    </div>
+    <div class="left_boxes3">
+        <div class="left_boxex_b4">Let's find some podcast to follow</div>
+        <div class="left_boxex_b5">we'll keep you updated with new episodes</div>
+        <div class="left_boxex_b6">Browse product</div>
+    </div>
+</div>
+<div class="main_right">
+
+</div> -->
